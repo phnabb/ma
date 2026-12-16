@@ -1,0 +1,58 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body, h1, h2, p, figure {
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  background: var(--background);
+  color: var(--ink);
+  font: 1rem/1.5 var(--serif);
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+a, button, input {
+  transition: var(--transition);
+}
+
+:is(a, button, input):hover {
+  color: var(--rose-dark);
+}
+
+:is(a, button, input):focus-visible {
+  outline: 0.15rem solid var(--rose-dark);
+  outline-offset: 0.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition: none;
+    --unfold: 0s;
+  }
+
+  *, *::before, *::after {
+    animation: none;
+    transition: none;
+  }
+}

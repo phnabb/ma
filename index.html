@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6ee">
+  <title>Мама, с днём рождения!</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page">
+  <button class="music" type="button" hidden aria-label="Музыка шкатулки" aria-pressed="false" title="Включить музыку">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 9h4l5-4v14l-5-4H3Z"/>
+      <path class="music__waves" d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/>
+      <path class="music__mute" d="m16 10 5 5m0-5-5 5"/>
+    </svg>
+  </button>
+  <svg class="confetti" width="100%" height="100%" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="wash" cx="28%" cy="18%" r="90%">
+        <stop stop-color="#fff2eb"/><stop offset=".52" stop-color="#f4a8ac" stop-opacity=".65"/><stop offset="1" stop-color="#cc546e" stop-opacity=".8"/>
+      </radialGradient>
+      <g id="petal">
+        <path fill="url(#wash)" d="M-13-6Q-11-14-4-11C4-15 17-5 10 8Q8 14 4 12C0 6-15 7-13-6"/>
+        <path fill="#fff7ed" opacity=".5" d="M-12-5Q-4 2 5 11Q1 3-12-5"/>
+      </g>
+      <g id="petal-alt" transform="rotate(107) scale(.72 1.1)"><use href="#petal"/></g>
+      <path id="star" fill="#d2a054" d="M0-9C1-2 2-1 7 0C2 1 1 2 0 9C-1 2-2 1-7 0C-2-1-1-2 0-9"/>
+      <path id="tiny-heart" fill="#d97c88" d="M0 6C-13-2-5-10 0-4C5-11 12-4 0 6"/>
+    </defs>
+    <g class="confetti__petals" opacity=".78">
+      <use href="#petal" x="9%" y="12%"/><use href="#petal-alt" x="32%" y="5%"/>
+      <use href="#petal" x="71%" y="13%"/><use href="#petal-alt" x="92%" y="7%"/>
+      <use href="#petal-alt" x="18%" y="33%"/><use href="#petal" x="85%" y="38%"/>
+      <use href="#petal" x="5%" y="57%"/><use href="#petal-alt" x="95%" y="63%"/>
+      <use href="#petal-alt" x="24%" y="76%"/><use href="#petal" x="73%" y="81%"/>
+      <use href="#petal" x="11%" y="93%"/><use href="#petal-alt" x="52%" y="94%"/>
+      <use href="#petal-alt" x="89%" y="90%"/>
+    </g>
+    <g class="confetti__sparkles" opacity=".75">
+      <use href="#star" x="21%" y="17%"/><use href="#star" x="62%" y="6%"/>
+      <use href="#star" x="82%" y="21%"/><use href="#star" x="6%" y="38%"/>
+      <use href="#star" x="28%" y="43%"/><use href="#star" x="94%" y="47%"/>
+      <use href="#star" x="17%" y="64%"/><use href="#star" x="78%" y="59%"/>
+      <use href="#star" x="7%" y="81%"/><use href="#star" x="36%" y="90%"/>
+      <use href="#star" x="68%" y="94%"/><use href="#star" x="91%" y="76%"/>
+      <use href="#tiny-heart" x="13%" y="25%"/><use href="#tiny-heart" x="76%" y="31%"/>
+      <use href="#tiny-heart" x="10%" y="71%"/><use href="#tiny-heart" x="84%" y="69%"/>
+      <use href="#tiny-heart" x="29%" y="96%"/><use href="#tiny-heart" x="88%" y="15%"/>
+    </g>
+  </svg>
+  <main class="greeting">
+    <h1 class="greeting__title">
+      <svg class="greeting__script" width="410" height="156" viewBox="0 0 410 156" role="img" aria-label="Мама," fill="#a53650">
+        <defs>
+          <g id="letter-a">
+            <path fill-rule="evenodd" d="M41 7C34-9 9 3 2 25C-5 47 12 55 32 29C26 52 44 52 64 23L62 22C47 41 35 49 41 29L51 2Q45-1 41 7ZM39 11C35 24 16 48 11 40C6 32 21 3 33 4Q39 4 39 11Z"/>
+          </g>
+        </defs>
+        <g transform="rotate(-6 205 78)">
+          <path d="M44 67C12 85 8 44 62 25C92 14 110 22 105 38C96 68 68 125 30 112C7 104 24 83 43 93C27 89 20 104 35 108C62 116 91 50 94 32C96 18 52 28 33 48C18 65 33 74 44 67Z"/>
+          <path d="M100 24Q108 23 105 38C101 61 93 86 94 95C110 68 145 16 161 18Q167 19 162 28C144 55 120 107 138 103Q148 101 164 80L166 82C131 132 105 106 145 39C124 59 106 89 95 107Q87 115 84 104C81 90 93 50 100 24Z"/>
+          <use href="#letter-a" x="152" y="61"/>
+          <path d="M200 98Q210 83 222 63Q228 59 231 63L224 98Q242 72 257 62Q266 57 264 65C259 79 243 121 273 83L275 85C259 110 231 120 251 72Q237 85 224 105Q213 113 215 98L220 72L202 100Z"/>
+          <use href="#letter-a" x="265" y="61"/>
+          <path d="M306 99C326 84 344 61 370 72C390 82 365 98 352 88C369 94 380 79 365 74Q344 68 308 101Z"/>
+          <path d="M332 101C343 94 343 115 322 122Q333 113 333 109C326 110 326 104 332 101Z"/>
+          <path d="M74 135C129 107 239 112 298 126C229 117 146 111 74 135Z"/>
+          <path d="M356 55C317 23 350 11 355 32C368 7 393 30 356 55ZM357 49C383 26 366 17 355 39C345 19 334 32 357 49Z" fill-rule="evenodd"/>
+        </g>
+      </svg>
+      <span class="greeting__subtitle">с днём рождения!</span>
+    </h1>
+    <div class="greeting__stage" data-state="closed">
+      <div class="envelope">
+        <button class="envelope__picture" type="button" aria-label="Открыть конверт" aria-controls="note" aria-expanded="false" data-action="open">
+          <svg class="envelope__art" width="500" height="330" viewBox="0 0 500 330" overflow="visible" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="paper" x2=".35" y2="1">
+                <stop stop-color="#ffe8e5"/><stop offset=".6" stop-color="#f6c7c9"/><stop offset="1" stop-color="#dfa5ab"/>
+              </linearGradient>
+              <linearGradient id="side" x2="1" y2=".35">
+                <stop stop-color="#ffdfdc"/><stop offset="1" stop-color="#da959f"/>
+              </linearGradient>
+              <linearGradient id="foil" x2="1" y2=".25">
+                <stop stop-color="#b87839"/><stop offset=".3" stop-color="#ffe8a7"/><stop offset=".55" stop-color="#c18942"/><stop offset=".8" stop-color="#fff1be"/><stop offset="1" stop-color="#b87a33"/>
+              </linearGradient>
+              <filter id="grain" x="0" y="0" width="100%" height="100%">
+                <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="9"/>
+                <feColorMatrix type="saturate" values="0"/>
+                <feComposite in2="SourceGraphic" operator="in"/>
+              </filter>
+              <filter id="haze" x="-40%" y="-150%" width="180%" height="400%"><feGaussianBlur stdDeviation="12"/></filter>
+              <filter id="contact" x="-25%" y="-200%" width="150%" height="500%"><feGaussianBlur stdDeviation="3.5"/></filter>
+              <filter id="lift" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dy="4" dx="1" stdDeviation="3" flood-color="#6b1832" flood-opacity=".38"/></filter>
+              <linearGradient id="sage" x2=".8" y2="1">
+                <stop stop-color="#cad1aa"/><stop offset=".55" stop-color="#92a58a"/><stop offset="1" stop-color="#556f61"/>
+              </linearGradient>
+              <g id="leaf">
+                <path fill="url(#sage)" d="M0 0Q-18-14 3-39Q15-13 0 0"/>
+                <path d="M0 0Q-4-14 3-37M-1-9L5-19M-1-17L-6-24M0-22L5-29" fill="none" stroke="#e1e0b9" stroke-width=".85"/>
+              </g>
+              <g id="sprig">
+                <path d="M0 0Q-8-43 5-85" stroke="#718265" stroke-width="1.6" fill="none"/>
+                <use href="#leaf" transform="translate(-2 -10) rotate(-59)"/><use href="#leaf" transform="translate(-3 -23) rotate(48) scale(.9)"/>
+                <use href="#leaf" transform="translate(-2 -39) rotate(-40) scale(.88)"/><use href="#leaf" transform="translate(0 -51) rotate(52) scale(.78)"/>
+                <use href="#leaf" transform="translate(3 -68) rotate(-27) scale(.62)"/><use href="#leaf" transform="translate(4 -76) rotate(17) scale(.75)"/>
+              </g>
+              <linearGradient id="pink" x2=".25" y2="1">
+                <stop stop-color="#ffe0db"/><stop offset=".48" stop-color="#e999a3"/><stop offset="1" stop-color="#a94360"/>
+              </linearGradient>
+              <linearGradient id="ivory" x2=".45" y2="1">
+                <stop stop-color="#fffff8"/><stop offset=".66" stop-color="#fff7df"/><stop offset="1" stop-color="#dfb583"/>
+              </linearGradient>
+              <radialGradient id="pollen" cx="35%" cy="28%" r="70%">
+                <stop stop-color="#fff0a2"/><stop offset=".52" stop-color="#edb347"/><stop offset="1" stop-color="#ae6028"/>
+              </radialGradient>
+              <g id="bud">
+                <path d="M0 5C-13-7-4-16 1-12Q12-12 0 5" fill="url(#pink)"/>
+                <path d="M0 7L-6-5L0 1L6-6Z" fill="#829371"/>
+                <path d="M-3-10Q1-8 0-2" fill="none" stroke="#fff0dd"/>
+              </g>
+              <g id="buds">
+                <path d="M0 0Q-4-60 9-91M0-24Q-4-44-23-59M1-42Q6-60 24-70M2-63L-9-79" fill="none" stroke="#93986e" stroke-width="1.25"/>
+                <use href="#bud" transform="translate(9 -91) rotate(15) scale(.85)"/><use href="#bud" transform="translate(-23 -59) rotate(-51)"/>
+                <use href="#bud" transform="translate(24 -70) rotate(39) scale(.75)"/><use href="#bud" transform="translate(-9 -79) rotate(-27) scale(.62)"/>
+              </g>
+              <g id="ray">
+                <path d="M0 0C-5-5-7-23-1-22Q6-24 3-9Z" stroke="#e4c6a3" stroke-width=".42" fill="url(#ivory)"/>
+                <path d="M0-5L-1-18" stroke="#e3c08f" stroke-width=".55"/>
+              </g>
+              <g id="rays"><use href="#ray"/><use href="#ray" transform="rotate(30) scale(.96)"/><use href="#ray" transform="rotate(60) scale(1.04)"/></g>
+              <g id="center">
+                <circle r="6.6" fill="url(#pollen)"/>
+                <circle r="5" stroke="#ffe291" stroke-width="1.6" stroke-dasharray="1 2" fill="none"/>
+                <path d="M-3-1h1M0-3h1M1 1h1M-2 3h1" stroke="#af692c" stroke-linecap="round"/>
+              </g>
+              <g id="daisy">
+                <use href="#rays"/><use href="#rays" transform="rotate(90)"/><use href="#rays" transform="rotate(180)"/><use href="#rays" transform="rotate(270)"/><use href="#center"/>
+              </g>
+              <g id="lobe">
+                <path d="M0 0C-3-4-17-19-9-25Q-6-30 0-27C9-31 14-23 8-14Q7-7 0 0" fill="url(#pink)" stroke="#ffddd5" stroke-width=".65"/>
+                <path d="M-6-23Q-2-18 0-5M4-22Q1-16 1-10" stroke="#fff1e9" opacity=".5" stroke-width=".8" fill="none"/>
+              </g>
+              <g id="pair"><use href="#lobe"/><use href="#lobe" transform="rotate(45) scale(.96)"/></g>
+              <g id="corolla"><use href="#pair"/><use href="#pair" transform="rotate(90)"/><use href="#pair" transform="rotate(180)"/><use href="#pair" transform="rotate(270)"/></g>
+              <g id="bloom">
+                <use href="#corolla"/><use href="#corolla" transform="rotate(24) scale(.74)"/><use href="#corolla" transform="rotate(9) scale(.46)"/>
+                <circle r="8" fill="#ad4755" stroke="#ffcf79" stroke-width="3" stroke-dasharray="1.3 2.3"/><use href="#center" transform="scale(.76)"/>
+              </g>
+              <radialGradient id="wax" cx="30%" cy="20%" r="82%">
+                <stop stop-color="#d64456"/><stop offset=".5" stop-color="#b9213c"/><stop offset="1" stop-color="#810f26"/>
+              </radialGradient>
+              <linearGradient id="rim" x1=".2" y1="0" x2=".7" y2="1">
+                <stop stop-color="#62091e"/><stop offset=".55" stop-color="#9c132d"/><stop offset="1" stop-color="#f87578"/>
+              </linearGradient>
+              <path id="heart" d="M0 14C-4 10-17 2-15-7C-14-15-4-16 0-9C5-17 15-14 15-6Q16 1 0 14Z"/>
+              <rect id="sheet" x="75" y="61" width="350" height="218" rx="6"/>
+              <path id="lid" d="M75 68Q75 61 82 61H418Q425 61 425 68L263 189Q250 199 237 189Z"/>
+            </defs>
+            <g class="envelope__shadow" fill="#88364a" transform="rotate(-3 250 170)">
+              <rect x="78" y="228" width="350" height="60" rx="22" opacity=".25" filter="url(#haze)"/>
+              <rect x="80" y="266" width="343" height="17" rx="7" opacity=".36" filter="url(#contact)"/>
+            </g>
+            <g class="envelope__flowers">
+              <use href="#sprig" transform="translate(106 236) rotate(-61) scale(.93)"/>
+              <use href="#sprig" transform="translate(99 186) rotate(-51) scale(.94)"/>
+              <use href="#sprig" transform="translate(88 124) rotate(-37)"/>
+              <use href="#sprig" transform="translate(111 90) rotate(-16) scale(.77)"/>
+              <use href="#buds" transform="translate(139 98) rotate(9) scale(.85)"/>
+              <use href="#buds" transform="translate(85 151) rotate(-35)"/>
+              <use href="#buds" transform="translate(103 213) rotate(-59) scale(.86)"/>
+              <use href="#sprig" transform="translate(96 213) rotate(-126) scale(.83)"/>
+              <use href="#daisy" transform="translate(124 51) rotate(12) scale(.87)"/>
+              <use href="#bloom" transform="translate(76 78) rotate(-18) scale(1.04)"/>
+              <use href="#daisy" transform="translate(42 113) rotate(-10) scale(.94)"/>
+              <use href="#daisy" transform="translate(68 129) scale(.62)"/>
+              <use href="#bloom" transform="translate(47 162) rotate(28) scale(.77)"/>
+              <use href="#daisy" transform="translate(59 203) rotate(16) scale(1.06)"/>
+              <use href="#bloom" transform="translate(52 239) scale(.48)"/>
+              <use href="#sprig" transform="translate(385 87) rotate(-30) scale(.78)"/>
+              <use href="#buds" transform="translate(379 97) rotate(14) scale(.89)"/>
+              <use href="#sprig" transform="translate(398 99) rotate(34)"/>
+              <use href="#sprig" transform="translate(415 146) rotate(43) scale(.92)"/>
+              <use href="#buds" transform="translate(404 157) rotate(45)"/>
+              <use href="#sprig" transform="translate(401 212) rotate(55) scale(.94)"/>
+              <use href="#buds" transform="translate(398 226) rotate(64) scale(.88)"/>
+              <use href="#sprig" transform="translate(412 226) rotate(112) scale(.76)"/>
+              <use href="#buds" transform="translate(413 222) rotate(139) scale(.76)"/>
+              <use href="#bloom" transform="translate(373 41) rotate(17) scale(.66)"/>
+              <use href="#daisy" transform="translate(416 48) rotate(-9) scale(1.12)"/>
+              <use href="#bloom" transform="translate(438 94) rotate(11) scale(.95)"/>
+              <use href="#daisy" transform="translate(466 127) scale(.73)"/>
+              <use href="#daisy" transform="translate(436 146) rotate(13)"/>
+              <use href="#bloom" transform="translate(447 193) rotate(-14) scale(1.03)"/>
+              <use href="#daisy" transform="translate(454 236) rotate(7) scale(.72)"/>
+              <use href="#star" x="21" y="80"/><use href="#star" x="181" y="36"/><use href="#star" x="313" y="26"/>
+              <use href="#star" x="469" y="48"/><use href="#star" x="481" y="213"/><use href="#star" x="34" y="276"/>
+            </g>
+            <g class="envelope__body" transform="rotate(-3 250 170)">
+              <use href="#sheet" fill="url(#paper)" stroke="#cc8b93"/>
+              <path fill="#b96e7c" d="M77 66H423L250 208Z"/>
+              <g class="envelope__insert">
+                <rect x="88" y="75" width="324" height="176" rx="3" fill="#fff8eb"/>
+                <rect x="94" y="81" width="312" height="164" fill="none" stroke="url(#foil)"/>
+              </g>
+              <g class="envelope__left">
+                <path fill="url(#side)" d="M75 67L241 189L78 277Q75 275 75 271Z"/>
+                <path d="M76 68L239 189" stroke="#bd7a87" stroke-width="3"/><path d="M76 70L238 190" stroke="#fff3e7"/>
+              </g>
+              <g class="envelope__right">
+                <path fill="url(#paper)" d="M425 67L259 189L422 277Q425 275 425 271Z"/>
+                <path d="M424 68L261 189" stroke="#bd7a87" stroke-width="3"/><path d="M424 70L262 190" stroke="#fff3e7"/>
+              </g>
+              <g class="envelope__bottom">
+                <path d="M77 275L236 164Q250 155 264 164L423 275" fill="none" stroke="#b56a7a" stroke-width="4" opacity=".6"/>
+                <path d="M76 275L236 165Q250 156 264 165L424 275Q423 279 418 279H82Q77 279 76 275" fill="url(#paper)"/>
+                <path d="M78 275L236 166Q250 157 264 166L422 275" fill="none" stroke="#fff4ed" stroke-width="1.6"/>
+              </g>
+              <use href="#sheet" filter="url(#grain)" opacity=".105"/>
+              <g class="envelope__flap">
+                <use href="#lid" fill="url(#paper)" filter="url(#lift)" stroke="#bd7983"/>
+                <use href="#lid" filter="url(#grain)" opacity=".1"/>
+                <path d="M76 67L237 188Q250 198 263 188L424 67M81 62H419" fill="none" stroke="#fff4e8" stroke-width="1.6"/>
+                <path d="M82 65L239 182Q250 190 261 182L418 65" fill="none" stroke="url(#foil)" stroke-width="1.65"/>
+              </g>
+              <g transform="translate(250 187)">
+                <g class="envelope__seal" filter="url(#lift)">
+                  <path fill="url(#wax)" stroke="#7b1028" d="M-32-6Q-35-16-25-20C-19-23-20-32-9-31Q-3-35 5-33C15-31 21-34 25-24C28-16 36-16 33-5Q31 1 34 8Q35 15 26 21C22 24 23 33 12 32Q6 31 1 34Q-7 36-13 31C-21 29-28 30-29 20Q-29 16-34 11Q-37 5-32-6Z"/>
+                  <g fill="none" stroke-linecap="round">
+                    <path d="M-30-9Q-32-15-24-18T-13-28M-7-30Q-3-33 6-30M18-29Q22-28 23-23" stroke="#ff9591" stroke-width="2.3"/>
+                    <path d="M-32 4Q-34 9-29 13M30-11L31-7M12 29Q18 30 20 26" stroke="#ec5964" stroke-width="2.5"/>
+                    <path d="M-25 18Q-22 26-14 26M25 17Q32 14 30 6" stroke="#700c23" stroke-width="3"/>
+                  </g>
+                  <circle r="26" fill="url(#wax)" stroke="url(#rim)" stroke-width="3.5"/>
+                  <circle r="22.5" fill="none" stroke="url(#rim)" stroke-width="1.7"/>
+                  <use href="#heart" y="2" fill="#60091e" stroke="#730b23" stroke-width="2"/>
+                  <use href="#heart" y="-1" fill="url(#wax)" stroke="#ed6670"/>
+                  <path d="M-13-6Q-11-16-2-10M3-10Q8-16 12-11" fill="none" stroke="#ff9c97" stroke-width="2" stroke-linecap="round"/>
+                  <ellipse cx="-28" cy="-13" rx="1.7" ry="1.2" fill="#ffd2b7"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </button>
+        <button class="button envelope__open" type="button" data-action="open" aria-controls="note" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 6L12 13L21 6M3 18L9 11M21 18L15 11"/>
+          </svg>
+          Открыть конверт
+        </button>
+      </div>
+      <article class="note" id="note" aria-labelledby="category" hidden>
+        <div class="note__content" aria-live="polite" aria-atomic="true">
+          <h2 class="note__category" id="category" tabindex="-1">Благодарность</h2>
+          <p class="note__text">Мама, спасибо, что даже по одному моему «привет» ты слышишь, когда мне нужны твои объятия.</p>
+        </div>
+        <div class="wish" hidden>
+          <button class="wish__cake" type="button" aria-label="Задуть свечку на тортике" data-action="blow" aria-controls="wish-text" aria-expanded="false">
+            <svg width="180" height="154" viewBox="0 0 180 154" aria-hidden="true">
+              <ellipse cx="90" cy="131" rx="79" ry="14" fill="#ebc6bf"/>
+              <ellipse cx="90" cy="127" rx="78" ry="13" fill="#fff9ee" stroke="url(#foil)" stroke-width="2"/>
+              <path fill="url(#pink)" d="M34 80H146V121C146 141 34 141 34 121Z"/>
+              <path d="M34 108C45 122 135 122 146 108" fill="none" stroke="#fff0dc" stroke-width="7"/>
+              <path fill="url(#ivory)" d="M34 79C34 57 146 57 146 79V95Q140 107 134 94T119 99T102 97T87 103T70 96T53 97T34 92Z"/>
+              <ellipse cx="90" cy="78" rx="55" ry="14" fill="#fff7e7" stroke="#efd2ba"/>
+              <use href="#bloom" transform="translate(54 78) scale(.38)"/><use href="#daisy" transform="translate(124 78) scale(.45)"/>
+              <rect x="85" y="39" width="10" height="40" rx="3" fill="url(#pink)"/>
+              <path stroke="#fff3e1" stroke-width="3" d="M85 51L95 44M85 62L95 55M85 73L95 66"/>
+              <path stroke="#582d39" stroke-width="2" d="M90 39V31"/>
+              <g class="wish__flame">
+                <path d="M90 35C72 31 91 13 92 5C94 17 107 29 90 35" fill="url(#pollen)"/>
+                <path d="M90 34Q82 31 91 20Q98 31 90 34" fill="#fff7c7"/>
+                <use href="#star" x="66" y="28"/><use href="#star" x="115" y="17"/>
+              </g>
+            </svg>
+          </button>
+          <button class="button wish__blow" type="button" data-action="blow" aria-controls="wish-text" aria-expanded="false">Задуть свечку</button>
+          <p class="wish__text" id="wish-text" tabindex="-1" hidden>Пусть в этом году сбудется то самое желание, о котором ты сейчас подумала!</p>
+        </div>
+        <div class="note__actions">
+          <button class="button note__next" type="button" data-action="next">Ещё записка</button>
+          <button class="note__back" type="button" data-action="back">К конверту</button>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
